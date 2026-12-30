@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search Accounts | Banking System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="..//css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="index.html"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> Banking System</a>
+    <input type="checkbox" id="menu" class="menu-check">
+    <label for="menu" class="menu-btn"><i class="fa-solid fa-bars" aria-hidden="true"></i> Menu</label>
+    <nav aria-label="Main">
+      <ul>
+        <li>
+          <a href="index.html"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> Dashboard</a>
+        </li>
+        <li>
+          <a href="accounts.html"><i class="fa-solid fa-users" aria-hidden="true"></i> Accounts</a>
+        </li>
+        <li>
+          <a href="deposits.html"><i class="fa-solid fa-circle-down" aria-hidden="true"></i> Deposits</a>
+        </li>
+        <li>
+          <a href="withdraw.html"><i class="fa-solid fa-circle-up" aria-hidden="true"></i> Withdraw</a>
+        </li>
+        <li>
+          <a href="transfer.html"><i class="fa-solid fa-right-left" aria-hidden="true"></i> Transfer Money</a>
+        </li>
+        <li>
+          <a href="transactions.html"><i class="fa-solid fa-receipt" aria-hidden="true"></i> Transactions</a>
+        </li>
+        <li>
+          <a href="search-accounts.html" class="active" aria-current="page">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            Search Accounts
+          </a>
+        </li>
+        <li>
+          <a href="reports.html"><i class="fa-solid fa-chart-column" aria-hidden="true"></i> Reports</a>
+        </li>
+      </ul>
+    </nav>
+    <button type="button" class="icon-btn settings" aria-label="Settings"><i class="fa-solid fa-gear" aria-hidden="true"></i></button>
+  </header>
+  <main>
+    <header class="page-head">
+      <div>
+        <h1>Search Accounts</h1>
+        <p>Find a customer by account number or name.</p>
+      </div>
+      <div class="actions"></div>
+    </header>
+    <form class="card form-grid">
+      <div class="field">
+        <label for="search-by-account-number">Search by Account Number</label>
+        <input id="search-by-account-number" type="text" placeholder="e.g. 1002-4587-01">
+      </div>
+      <div class="field">
+        <label for="search-by-customer-name">Search by Customer Name</label>
+        <input id="search-by-customer-name" type="text" placeholder="e.g. Ayesha Khan">
+      </div>
+      <div class="actions wide">
+        <button type="button" class="btn primary"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> Search</button>
+        <button type="reset" class="btn soft">Clear</button>
+      </div>
+    </form>
+    <section class="card">
+      <div class="card-head">
+        <h2>Account details</h2>
+      </div>
+      <dl class="details">
+        <div>
+          <dt>Customer Name</dt>
+          <dd>Ayesha Khan</dd>
+        </div>
+        <div>
+          <dt>Account Number</dt>
+          <dd>1002-4587-01</dd>
+        </div>
+        <div>
+          <dt>Account Type</dt>
+          <dd>Savings</dd>
+        </div>
+        <div>
+          <dt>Account Balance</dt>
+          <dd>$48,250.00</dd>
+        </div>
+        <div>
+          <dt>Account Status</dt>
+          <dd><span class="badge active">Active</span></dd>
+        </div>
+        <div>
+          <dt>Account Opening Date</dt>
+          <dd>Mar 12, 2024</dd>
+        </div>
+        <div>
+          <dt>Email</dt>
+          <dd>ayesha.khan@example.com</dd>
+        </div>
+        <div>
+          <dt>Phone Number</dt>
+          <dd>+1 555 014 2298</dd>
+        </div>
+      </dl>
+    </section>
+    <h2 class="on-dark">Transaction summary</h2>
+    <section class="stats cols-2" aria-label="Summary">
+      <article class="card stat">
+        <span class="icon green"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i></span>
+        <h3>Total Deposits</h3>
+        <p class="value">$96,400</p>
+        <p class="note"><b class="up">+12.0%</b> this year</p>
+      </article>
+      <article class="card stat">
+        <span class="icon red"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></span>
+        <h3>Total Withdrawals</h3>
+        <p class="value">$48,150</p>
+        <p class="note"><b class="down">-5.3%</b> this year</p>
+      </article>
+    </section>
+    <section class="card">
+      <div class="card-head">
+        <h2>Recent Transactions</h2>
+      </div>
+      <div class="table-wrap" tabindex="0">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Date</th>
+              <th scope="col">Type</th>
+              <th scope="col">Amount</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Dec 29, 2026</td>
+              <td>Deposit</td>
+              <td><strong class="green">+$2,500.00</strong></td>
+              <td><span class="badge completed">Completed</span></td>
+            </tr>
+            <tr>
+              <td>Dec 18, 2026</td>
+              <td>Withdrawal</td>
+              <td><strong class="red">-$900.00</strong></td>
+              <td><span class="badge completed">Completed</span></td>
+            </tr>
+            <tr>
+              <td>Dec 05, 2026</td>
+              <td>Transfer</td>
+              <td><strong class="blue">$1,750.00</strong></td>
+              <td><span class="badge completed">Completed</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+<script src="../js/app.js"></script>
+</html>

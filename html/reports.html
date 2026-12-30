@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reports | Banking System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="..//css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="index.html"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> Banking System</a>
+    <input type="checkbox" id="menu" class="menu-check">
+    <label for="menu" class="menu-btn"><i class="fa-solid fa-bars" aria-hidden="true"></i> Menu</label>
+    <nav aria-label="Main">
+      <ul>
+        <li>
+          <a href="index.html"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> Dashboard</a>
+        </li>
+        <li>
+          <a href="accounts.html"><i class="fa-solid fa-users" aria-hidden="true"></i> Accounts</a>
+        </li>
+        <li>
+          <a href="deposits.html"><i class="fa-solid fa-circle-down" aria-hidden="true"></i> Deposits</a>
+        </li>
+        <li>
+          <a href="withdraw.html"><i class="fa-solid fa-circle-up" aria-hidden="true"></i> Withdraw</a>
+        </li>
+        <li>
+          <a href="transfer.html"><i class="fa-solid fa-right-left" aria-hidden="true"></i> Transfer Money</a>
+        </li>
+        <li>
+          <a href="transactions.html"><i class="fa-solid fa-receipt" aria-hidden="true"></i> Transactions</a>
+        </li>
+        <li>
+          <a href="search-accounts.html"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> Search Accounts</a>
+        </li>
+        <li>
+          <a href="reports.html" class="active" aria-current="page"><i class="fa-solid fa-chart-column" aria-hidden="true"></i> Reports</a>
+        </li>
+      </ul>
+    </nav>
+    <button type="button" class="icon-btn settings" aria-label="Settings"><i class="fa-solid fa-gear" aria-hidden="true"></i></button>
+  </header>
+  <main>
+    <header class="page-head">
+      <div>
+        <h1>Reports</h1>
+        <p>Financial performance, July to December 2026.</p>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn light"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Export PDF</button>
+        <button type="button" class="btn ghost"><i class="fa-solid fa-download" aria-hidden="true"></i> Download Report</button>
+      </div>
+    </header>
+    <form class="card toolbar">
+      <label>From <input type="date" value="2026-07-01"></label>
+      <label>To <input type="date" value="2026-12-29"></label>
+      <select aria-label="Period">
+        <option>Monthly</option>
+        <option>Yearly</option>
+      </select>
+    </form>
+    <section class="stats cols-4" aria-label="Summary">
+      <article class="card stat">
+        <span class="icon green"><i class="fa-solid fa-sack-dollar" aria-hidden="true"></i></span>
+        <h3>Total Deposits</h3>
+        <p class="value">$1,438,920</p>
+        <p class="note"><b class="up">+8.7%</b> vs last period</p>
+      </article>
+      <article class="card stat">
+        <span class="icon red"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></span>
+        <h3>Total Withdrawals</h3>
+        <p class="value">$912,380</p>
+        <p class="note"><b class="down">-2.1%</b> vs last period</p>
+      </article>
+      <article class="card stat">
+        <span class="icon blue"><i class="fa-solid fa-right-left" aria-hidden="true"></i></span>
+        <h3>Total Transfers</h3>
+        <p class="value">$624,500</p>
+        <p class="note"><b class="up">+4.6%</b> vs last period</p>
+      </article>
+      <article class="card stat">
+        <span class="icon "><i class="fa-solid fa-receipt" aria-hidden="true"></i></span>
+        <h3>Total Transactions</h3>
+        <p class="value">8,942</p>
+        <p class="note"><b class="up">+5.9%</b> vs last period</p>
+      </article>
+    </section>
+    <div class="layout charts">
+      <section class="card span">
+        <div class="card-head">
+          <h2>Monthly Deposits vs Withdrawals</h2>
+        </div>
+        <div class="chart" role="img" aria-label="Deposits exceeded withdrawals every month from July to December">
+          <div class="bar-group">
+            <div class="bar-pair"><span class="bar deposit h-55"></span><span class="bar withdraw h-40"></span></div>
+            <small>Jul</small>
+          </div>
+          <div class="bar-group">
+            <div class="bar-pair"><span class="bar deposit h-60"></span><span class="bar withdraw h-45"></span></div>
+            <small>Aug</small>
+          </div>
+          <div class="bar-group">
+            <div class="bar-pair"><span class="bar deposit h-70"></span><span class="bar withdraw h-40"></span></div>
+            <small>Sep</small>
+          </div>
+          <div class="bar-group">
+            <div class="bar-pair"><span class="bar deposit h-65"></span><span class="bar withdraw h-50"></span></div>
+            <small>Oct</small>
+          </div>
+          <div class="bar-group">
+            <div class="bar-pair"><span class="bar deposit h-80"></span><span class="bar withdraw h-55"></span></div>
+            <small>Nov</small>
+          </div>
+          <div class="bar-group">
+            <div class="bar-pair"><span class="bar deposit h-95"></span><span class="bar withdraw h-60"></span></div>
+            <small>Dec</small>
+          </div>
+        </div>
+        <ul class="legend">
+          <li><span class="dot c-green"></span>Deposits</li>
+          <li><span class="dot c-red"></span>Withdrawals</li>
+        </ul>
+      </section>
+      <section class="card ">
+        <div class="card-head">
+          <h2>Transaction Overview</h2>
+        </div>
+        <div class="donut overview" role="img" aria-label="transactions: Deposits 55%, Withdrawals 32%, Transfers 13%">
+          <p><strong>8,942</strong>transactions</p>
+        </div>
+        <ul class="legend">
+          <li><span class="dot c-green"></span>Deposits 55%</li>
+          <li><span class="dot c-red"></span>Withdrawals 32%</li>
+          <li><span class="dot c-blue"></span>Transfers 13%</li>
+        </ul>
+      </section>
+      <section class="card ">
+        <div class="card-head">
+          <h2>Account Growth</h2>
+        </div>
+        <div class="chart" role="img" aria-label="Accounts grew steadily from July to December">
+          <div class="bar-group">
+            <div class="bar-pair"><span class="bar growth h-55"></span></div>
+            <small>Jul</small>
+          </div>
+          <div class="bar-group">
+            <div class="bar-pair"><span class="bar growth h-60"></span></div>
+            <small>Aug</small>
+          </div>
+          <div class="bar-group">
+            <div class="bar-pair"><span class="bar growth h-65"></span></div>
+            <small>Sep</small>
+          </div>
+          <div class="bar-group">
+            <div class="bar-pair"><span class="bar growth h-75"></span></div>
+            <small>Oct</small>
+          </div>
+          <div class="bar-group">
+            <div class="bar-pair"><span class="bar growth h-80"></span></div>
+            <small>Nov</small>
+          </div>
+          <div class="bar-group">
+            <div class="bar-pair"><span class="bar growth h-95"></span></div>
+            <small>Dec</small>
+          </div>
+        </div>
+      </section>
+    </div>
+    <section class="card">
+      <div class="card-head">
+        <h2>Recent financial reports</h2>
+      </div>
+      <div class="table-wrap" tabindex="0">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Report Name</th>
+              <th scope="col">Report Type</th>
+              <th scope="col">Generated Date</th>
+              <th scope="col">Amount</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>December Deposits</td>
+              <td>Deposit</td>
+              <td>Dec 29, 2026</td>
+              <td>$386,200</td>
+              <td><span class="badge completed">Completed</span></td>
+            </tr>
+            <tr>
+              <td>November Summary</td>
+              <td>Monthly</td>
+              <td>Dec 01, 2026</td>
+              <td>$742,900</td>
+              <td><span class="badge completed">Completed</span></td>
+            </tr>
+            <tr>
+              <td>Q4 Transfers</td>
+              <td>Quarterly</td>
+              <td>Dec 28, 2026</td>
+              <td>$318,400</td>
+              <td><span class="badge pending">Pending</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+<script src="../js/app.js"></script>
+</html>

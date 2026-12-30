@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deposits | Banking System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="..//css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="index.html"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> Banking System</a>
+    <input type="checkbox" id="menu" class="menu-check">
+    <label for="menu" class="menu-btn"><i class="fa-solid fa-bars" aria-hidden="true"></i> Menu</label>
+    <nav aria-label="Main">
+      <ul>
+        <li>
+          <a href="index.html"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> Dashboard</a>
+        </li>
+        <li>
+          <a href="accounts.html"><i class="fa-solid fa-users" aria-hidden="true"></i> Accounts</a>
+        </li>
+        <li>
+          <a href="deposits.html" class="active" aria-current="page"><i class="fa-solid fa-circle-down" aria-hidden="true"></i> Deposits</a>
+        </li>
+        <li>
+          <a href="withdraw.html"><i class="fa-solid fa-circle-up" aria-hidden="true"></i> Withdraw</a>
+        </li>
+        <li>
+          <a href="transfer.html"><i class="fa-solid fa-right-left" aria-hidden="true"></i> Transfer Money</a>
+        </li>
+        <li>
+          <a href="transactions.html"><i class="fa-solid fa-receipt" aria-hidden="true"></i> Transactions</a>
+        </li>
+        <li>
+          <a href="search-accounts.html"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> Search Accounts</a>
+        </li>
+        <li>
+          <a href="reports.html"><i class="fa-solid fa-chart-column" aria-hidden="true"></i> Reports</a>
+        </li>
+      </ul>
+    </nav>
+    <button type="button" class="icon-btn settings" aria-label="Settings"><i class="fa-solid fa-gear" aria-hidden="true"></i></button>
+  </header>
+  <main>
+    <header class="page-head">
+      <div>
+        <h1>Deposits</h1>
+        <p>Record and review account deposits.</p>
+      </div>
+      <div class="actions"></div>
+    </header>
+    <section class="stats cols-3" aria-label="Summary">
+      <article class="card stat">
+        <span class="icon green"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i></span>
+        <h3>Total Deposits</h3>
+        <p class="value">$1,438,920</p>
+        <p class="note"><b class="up">+8.7%</b> vs last month</p>
+      </article>
+      <article class="card stat">
+        <span class="icon green"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i></span>
+        <h3>Today's Deposits</h3>
+        <p class="value">$42,650</p>
+        <p class="note"><b class="up">+4.3%</b> vs yesterday</p>
+      </article>
+      <article class="card stat">
+        <span class="icon green"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i></span>
+        <h3>Monthly Deposits</h3>
+        <p class="value">$386,200</p>
+        <p class="note"><b class="up">+5.1%</b> vs November</p>
+      </article>
+    </section>
+    <section class="card">
+      <div class="card-head">
+        <h2>New deposit</h2>
+      </div>
+      <form class="form-grid">
+        <div class="field">
+          <label for="select-account">Select Account</label>
+          <select id="select-account">
+            <option>Ayesha Khan · 1002-4587-01</option>
+            <option>Daniel Carter · 1002-7731-02</option>
+            <option>Maria Gomez · 1002-1904-03</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="account-number">Account Number</label>
+          <input id="account-number" type="text" value="1002-4587-01" readonly>
+        </div>
+        <div class="field">
+          <label for="account-holder">Account Holder</label>
+          <input id="account-holder" type="text" value="Ayesha Khan" readonly>
+        </div>
+        <div class="field">
+          <label for="deposit-amount">Deposit Amount</label>
+          <input id="deposit-amount" type="number" placeholder="0.00">
+        </div>
+        <div class="field">
+          <label for="deposit-date">Deposit Date</label>
+          <input id="deposit-date" type="date" value="2026-12-29">
+        </div>
+        <div class="field wide">
+          <label for="description">Description</label>
+          <textarea id="description" rows="3" placeholder="Add a short note"></textarea>
+        </div>
+        <div class="wide">
+          <button type="button" class="btn primary block green"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i> Deposit Money</button>
+        </div>
+      </form>
+    </section>
+    <section class="card">
+      <div class="card-head">
+        <h2>Recent Deposits</h2>
+      </div>
+      <div class="table-wrap" tabindex="0">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Customer Name</th>
+              <th scope="col">Account Number</th>
+              <th scope="col">Amount</th>
+              <th scope="col">Date</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Ayesha Khan</td>
+              <td>1002-4587-01</td>
+              <td><strong class="green">+$2,500.00</strong></td>
+              <td>Dec 29, 2026</td>
+              <td><span class="badge completed">Completed</span></td>
+            </tr>
+            <tr>
+              <td>Omar Siddiqui</td>
+              <td>1002-3368-04</td>
+              <td><strong class="green">+$8,900.00</strong></td>
+              <td>Dec 28, 2026</td>
+              <td><span class="badge completed">Completed</span></td>
+            </tr>
+            <tr>
+              <td>Daniel Carter</td>
+              <td>1002-7731-02</td>
+              <td><strong class="green">+$1,150.00</strong></td>
+              <td>Dec 27, 2026</td>
+              <td><span class="badge pending">Pending</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+<script src="../js/app.js"></script>
+</html>
